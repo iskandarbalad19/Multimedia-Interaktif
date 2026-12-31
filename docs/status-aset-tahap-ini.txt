@@ -1,0 +1,16 @@
+STATUS ASET MMI — TAHAP SEMENTARA
+
+Gambar:
+- 5 aset gambar sudah ditambahkan dan diintegrasikan ke halaman beranda, materi teks, materi gambar/grafis, dan contoh integrasi.
+- Rincian nama dan penempatan aset tercantum di assets/images/README.txt.
+
+Audio:
+- 7 file narasi MP3 tersedia untuk pembuka, lima unsur, dan penutup.
+
+Video:
+- Belum disertakan. Halaman unsur video tetap menampilkan materi konseptual dan penanda bahwa pemutar video akan ditambahkan setelah aset final tersedia.
+- Narasi unsur video saat ini hanya tersedia sebagai file audio terpisah, bukan track audio video.
+
+Catatan:
+- Periksa kembali kecocokan setiap narasi dan gambar dengan naskah/storyboard sebelum digunakan dalam pembelajaran.
+- Pastikan hak penggunaan dan atribusi aset telah diverifikasi.
